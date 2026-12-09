@@ -5,7 +5,7 @@ import { connect } from 'cloudflare:sockets';
 // How to generate your own UUID:
 // [Windows] Press "Win + R", input cmd and run:  Powershell -NoExit -Command "[guid]::NewGuid()"
 // [Mac/Linux] On your Terminal enter the command "uuidgen" and press Enter
-let userID = '92d20039-85f6-419b-bc13-938f2a2ed182';
+let userID = '330448a4-437b-4a13-bfa9-7a34092412f3';
 
 const proxyIPs = ["163.5.29.251"]; // ['cdn-all.xn--b6gac.eu.org', 'cdn.xn--b6gac.eu.org', 'cdn-b100.xn--b6gac.eu.org', 'edgetunnel.anycast.eu.org', 'cdn.anycast.eu.org'];
 let proxyIP = proxyIPs[Math.floor(Math.random() * proxyIPs.length)];
